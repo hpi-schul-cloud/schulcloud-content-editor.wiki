@@ -1,5 +1,4 @@
-#Export search component
-## create component
+# create component
 It's always a good thing to reuse code. So you can export the search-component as a custom html component.
 It's as simple as open a command line window and type in
 
@@ -7,7 +6,7 @@ It's as simple as open a command line window and type in
 
 after running this command you can find a js-file in the ```component-export``` folder called ```searchComponent.js```.
 
-## use component
+# use component
 ```
 <html>
   <header></header>
@@ -19,8 +18,8 @@ after running this command you can find a js-file in the ```component-export``` 
 ```
 you can find an example in the root directory of this repo called "demo.html"
 
-## known bugs
+# known bugs
 at the moment, not all css is scoped so you might break your design when you include this component. We are working on this.
 
-## screenshot
+# screenshot
 ![image](https://user-images.githubusercontent.com/22987140/35484005-657fa1a6-0449-11e8-8255-907278ab9e25.png)
