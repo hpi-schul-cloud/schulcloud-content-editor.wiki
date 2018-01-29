@@ -24,7 +24,7 @@ you can find an example in the root directory of this repo called "demo.html"
 
 # read more
 ## known bugs
-At the moment, not all css is scoped so you might break your design when you include this component. We are working on this.
+At the moment, not all css is scoped so you might break your design when you include this component. We are working on this. [#59](https://github.com/schul-cloud/schulcloud-content-editor/issues/59)
 
 ## how it is implemented
 I've found [this awesome guide](http://vuetips.com/vue-web-components) and [this repo](https://github.com/kartsims/vue-customelement-bundler). On these two pages I've found everything I need to export an .vue component. The webpack file is almost completly identical to the repo. Only css & sass handling was added. 
