@@ -1,5 +1,5 @@
-# add to "edit-page"
+## add to "edit-page"
 ...
 
-# add to "direct edit in table"
+## add to "direct edit in table"
 ...
