@@ -3,7 +3,7 @@
   * [export search component](https://github.com/schul-cloud/schulcloud-content-editor/wiki/Export-search-component)
 
 **code**
-  * [use language files](https://github.com/schul-cloud/schulcloud-content-editor/wiki/language-files)
+  * [how to use language files](https://github.com/schul-cloud/schulcloud-content-editor/wiki/language-files)
 
 **extend project**
   * [new form fields](https://github.com/schul-cloud/schulcloud-content-editor/wiki/add-new-form-fields)
