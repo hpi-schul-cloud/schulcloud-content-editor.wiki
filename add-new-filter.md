@@ -37,6 +37,7 @@ export default {
       // TODO
       // fill this.apiQuery, this.urlQuery and displayString here
       // this.apiQuery is using feathersJS
+      //   https://docs.feathersjs.com/api/databases/querying.html
       // this.urlQuery is displayed in URL (obviously)
       // displayString is shown in the filter-component as a chip
 
