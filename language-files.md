@@ -1,5 +1,5 @@
-## Usage
-Create/Use language folder in src/lang/... (e.g. "de")
+## Lang file
+Create/Use language folder in ```src/lang/... (e.g. "de")```
 Create .js file for each Vue Component (e.g. searchContent.js)
 Enter a dictionary like the following:
 ```
@@ -9,26 +9,18 @@ Enter a dictionary like the following:
 
 };`
 ```
+## Usage
 
-Use the translated string like this:
-```{{$lang.searchContent.searchResults_for}}```
+Use the translated string (in vue components) like this:
+```{{$lang.{file}.{key}}}```
 
-## Lang file 
-js-lang file are located in ```\src\lang\de```
-```
-//messages.js
-module.exports = {
-  new_text : 'New Text!'
-}
-```
-## use lang file (in vue components)
-```$lang.{file}.{key}```
+Example: 
 
-```<h1>{{$lang.messages.new_text}}</h1>```
+```<h1>{{$lang.searchContent.searchResults_for}}</h1>```
 
 Results in: 
 
-```<h1>New Text!</h1>```
+```<h1>Suche nach</h1>```
 
 ## add language
 1. create new folder at ```\src\lang``` and name it with abbreviation of new language, e.g. 'en' for English
