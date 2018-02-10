@@ -4,7 +4,7 @@
 2. Create .js file for each Vue Component (e.g. searchContent.js)
 3. Enter a dictionary like the following:
 
-`module.exports = {
+` module.exports = {
   search_for: 'Suche nach',
   searchResults_for: 'Suchergebnisse für',
   nothing_found: 'keine Ergebnisse gefunden',
@@ -13,7 +13,7 @@
 
   // [Enter more translations here...]
 
-};`
+}; `
 
 4. Use the translated string like this:
 
