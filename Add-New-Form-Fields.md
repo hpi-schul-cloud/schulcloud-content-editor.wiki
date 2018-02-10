@@ -21,6 +21,7 @@
           <md-input v-model="data.fieldname"></md-input>
           <span class="md-error">{{errors.first('fieldname')}}</span>
         </md-field>
-</td>```
+</td>
+```
 
 2. Replace 'fieldname' with the name of the field
