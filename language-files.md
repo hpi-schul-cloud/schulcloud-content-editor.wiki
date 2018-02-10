@@ -1,4 +1,4 @@
-## Add lang file 
+## Lang file 
 js-lang file are located in ```\src\lang\de```
 ```
 //messages.js
