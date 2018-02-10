@@ -1,5 +1,5 @@
-# usage
-## create/export component
+# Usage
+## Create/Export Component
 It's always a good thing to reuse code. So you can export the search-component as a custom html component.
 It's as simple as open a command line window and type in
 
