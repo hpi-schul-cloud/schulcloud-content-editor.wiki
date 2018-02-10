@@ -1,6 +1,6 @@
 ## 1. create new Filter Dialog
-1. create a new component (.vue-file) at `\src\components\dialogs\filter`
-2. copy the following template into your new component 
+1. Create a new component (.vue-file) at `\src\components\dialogs\filter`
+2. Copy the following template into your new component 
 ```javascript
 <template>  
     <md-dialog :md-active.sync="isActive">
