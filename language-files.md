@@ -16,7 +16,7 @@ Use the translated string (in vue components) like this:
 
 Example: 
 
-```<h1>{{$lang.searchContent.searchResults_for}}</h1>```
+```<h1>{{$lang.searchContent.search_for}}</h1>```
 
 Results in: 
 
