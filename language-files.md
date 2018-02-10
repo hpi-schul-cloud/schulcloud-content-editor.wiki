@@ -23,7 +23,7 @@ Results in:
 ```<h1>Suche nach</h1>```
 
 ## add language
-1. create new folder at ```\src\lang``` and name it with abbreviation of new language, e.g. 'en' for English
+1. create new folder in ```src/lang/... (e.g. "en")``` 
 2. copy js-files from ```\src\lang\de``` in new folder
 ```
 └── lang
