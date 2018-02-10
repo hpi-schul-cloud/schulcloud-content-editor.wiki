@@ -12,5 +12,13 @@
 3. Add field to dictionary in data() function in export default (edit.vue)
 4. Add field to dictionary in submitData() function
 
-## Add To "Direct Edit In Table"
-...
+## Add To "Edit in Table" 
+
+1. Add the following snippet to the contentTableRow.vue component 
+`<td>
+        <md-field :class="{'md-input-invalid': errors.has('fieldname')}">
+          <md-input v-model="data.fieldname"></md-input>
+          <span class="md-error">{{errors.first('fieldname')}}</span>
+        </md-field>
+</td>`
+2. Replace 'fieldname' with the name of the field
