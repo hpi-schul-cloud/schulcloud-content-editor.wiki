@@ -8,8 +8,11 @@ module.exports = {
 ```
 ## use lang file (in vue components)
 ```$lang.{file}.{key}```
+
 ```<h1>{{$lang.messages.new_text}}</h1>```
+
 Results in: 
+
 ```<h1>New Text!</h1>```
 
 ## add language
