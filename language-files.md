@@ -1,4 +1,4 @@
-##Usage
+## Usage
 Create/Use language folder in src/lang/... (e.g. "de")
 Create .js file for each Vue Component (e.g. searchContent.js)
 Enter a dictionary like the following:
