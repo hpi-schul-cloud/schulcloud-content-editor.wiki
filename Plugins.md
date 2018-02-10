@@ -1,6 +1,6 @@
 # What Plugins are we using?
 ## visual
-In generall we are using [vue-material](https://vuematerial.io/) to give this project a cool material design.
+In general we are using [vue-material](https://vuematerial.io/) to give this project a cool material design.
 
 ## functional
 * routing: [vue-router](https://router.vuejs.org/de/)
