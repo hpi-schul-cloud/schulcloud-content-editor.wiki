@@ -1,4 +1,5 @@
 **general**
+  * [Login](https://github.com/schul-cloud/schulcloud-content-editor/wiki/login)
   * [used PlugIns](https://github.com/schul-cloud/schulcloud-content-editor/wiki/Plugins)
   * [export search component](https://github.com/schul-cloud/schulcloud-content-editor/wiki/Export-search-component)
 ---
