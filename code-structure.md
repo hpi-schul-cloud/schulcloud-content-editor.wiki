@@ -1,1 +1,1 @@
-![Code Structure](https://picload.org/thumbnail/dagcdlgw/code-structure.jpg)
+![Code Structure](https://picload.org/image/dagcdlgw/code-structure.png)
