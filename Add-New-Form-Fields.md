@@ -1,5 +1,7 @@
 ## Add To "Edit-Page"
 
+0. available prestyled input fields: [vuematerial documentation](https://vuematerial.io/components/form)
+
 1. Add the following snippet to the edit.vue component
 
 ```
